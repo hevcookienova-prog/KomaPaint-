@@ -2,9 +2,9 @@
 
 A free drawing application for manga artists and digital artists.
 
-KomaPaint is a drawing application built to make digital art and manga creation more accessible. It brings together essential drawing tools, layer management, manga-focused features, and brush customization in one application.
+KomaPaint is a drawing application built to make digital art and manga creation more accessible. It brings together essential drawing tools, layer management, manga-focused features, and brush customization in one application. (well not really)
 
-The goal is simple: give artists a place to draw without requiring expensive subscriptions, accounts, or complicated setup.
+The goal is simple: give artists a place to draw without requiring expensive subscriptions, accounts, or complicated setup. and blah blah blah idk what am I doing
 
 KomaPaint is free to use and released under the MIT License.
 
@@ -65,7 +65,11 @@ The built-in brush catalog helps organize and manage brushes.
 - Import Clip Studio Paint ".sut" brushes.
 - Export and share brushes through QR codes.
 
-Experimental feature: Brush QR code importing is still experimental. Compatibility with different brush formats is not guaranteed. Some imported brush settings may also require adjustments because conversions can be approximate.
+(coming next)
+Layer Folders
+newer animation mode UI
+improved Brush Import and Renderer
+and More (about 26 of em)
 
 Installation
 
@@ -81,7 +85,7 @@ Version Information
 This repository contains the Java version of KomaPaint.
 
 - Main Version: 2.0
-- Java Version: 2.2
+- Java Version: 2.2 (which idk why I did this)
 
 These are separate development versions and do not share the same version numbering.
 
@@ -89,18 +93,18 @@ Credits
 
 KomaPaint is credited to:
 
-- Kuro
-- Christian
-- Claude (AI-assisted development)
+- Kuro (The Dev Which was me)
+- Chris tian (the OG who Left the Development, it's originated by him)
+- Claude (AI-assisted development, yeah it's AI Assisted why? because I have many things to do.)
 
 License
 
 KomaPaint is released under the MIT License.
 
-You are free to use, copy, modify, and distribute the software under the terms of the license.
+You are free to use, copy, modify, and distribute the software under the terms of the license. (please Message me)
 
 See the "LICENSE" file for details.
 
 ---
 
-KomaPaint — A home for artists who just want to create.
+KomaPaint — idk 
