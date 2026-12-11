@@ -84,10 +84,10 @@ Version Information
 
 This repository contains the Java version of KomaPaint.
 
-- Main Version: 2.0
+- Main Version: v2.x (go to the Release)
 - Java Version: 2.2 (which idk why I did this)
 
-These are separate development versions and do not share the same version numbering.
+These are separate development versions and do not share the same version numbering. and Yeah idk 
 
 Credits
 
